@@ -1,0 +1,451 @@
+{
+  "sistema": "ZERCAM-25",
+  "version": "1.0.0",
+  "descripcion": "Catálogo oficial de los 25 plugins de las Unidades Constructoras, conectados uno a uno con las 25 skills de .agent/skills/ y con acceso a ecosistemas abiertos globales.",
+  "plataformas_globales": [
+    {
+      "nombre": "GitHub",
+      "uso_principal": "Búsqueda de proyectos abiertos, bibliotecas, plantillas de interfaz, herramientas de servidor y despliegue."
+    },
+    {
+      "nombre": "Hugging Face",
+      "uso_principal": "Búsqueda de modelos abiertos de inteligencia artificial, voz, traducción, análisis visual y conjuntos de prueba."
+    },
+    {
+      "nombre": "Gitee",
+      "uso_principal": "Búsqueda de repositorios abiertos de Asia, componentes ligeros, paneles y soluciones empresariales."
+    },
+    {
+      "nombre": "ModelScope",
+      "uso_principal": "Búsqueda de modelos de inteligencia artificial abiertos de alta eficiencia, audio, visión y procesamiento multilingüe."
+    }
+  ],
+  "total_plugins": 25,
+  "plugins": [
+    {
+      "id": "plugin-01",
+      "numero": "01",
+      "nombre": "Conector de Arquitectura General",
+      "skill_conectada": ".agent/skills/01-arquitectura/SKILL.md",
+      "unidad_constructora": "Unidad 01 — Planos y Estructura",
+      "especialista": "Arquitecto de Sistemas",
+      "agente": "agente-01-arquitectura",
+      "plataformas_conectadas": ["GitHub", "Gitee"],
+      "explicacion_sencilla": "Consulta planos de referencia y estructuras probadas para organizar todo el proyecto con orden antes de construir.",
+      "capacidades": [
+        "Comparar arquitecturas simples y escalables",
+        "Definir separación limpia entre pantallas, motor interno y datos",
+        "Evaluar compatibilidad entre todas las piezas del sistema"
+      ],
+      "estado": "activo"
+    },
+    {
+      "id": "plugin-02",
+      "numero": "02",
+      "nombre": "Explorador de Código Abierto",
+      "skill_conectada": ".agent/skills/02-busqueda-open-source/SKILL.md",
+      "unidad_constructora": "Unidad 02 — Búsqueda Open-Source",
+      "especialista": "Explorador de Código Abierto",
+      "agente": "agente-02-open-source",
+      "plataformas_conectadas": ["GitHub", "Gitee"],
+      "explicacion_sencilla": "Busca proyectos gratuitos y confiables ya hechos en internet para reutilizar soluciones probadas y ahorrar tiempo.",
+      "capacidades": [
+        "Localizar repositorios activos en GitHub y Gitee",
+        "Revisar licencias libres compatibles (MIT, Apache 2.0)",
+        "Detectar proyectos abandonados para evitar riesgos"
+      ],
+      "estado": "activo"
+    },
+    {
+      "id": "plugin-03",
+      "numero": "03",
+      "nombre": "Conector de Modelos IA Abiertos",
+      "skill_conectada": ".agent/skills/03-modelos-ia/SKILL.md",
+      "unidad_constructora": "Unidad 03 — Modelos IA",
+      "especialista": "Ingeniero de Modelos IA",
+      "agente": "agente-03-modelos-ia",
+      "plataformas_conectadas": ["Hugging Face", "ModelScope"],
+      "explicacion_sencilla": "Encuentra el modelo de inteligencia artificial más económico, preciso y liviano para cada tarea del proyecto.",
+      "capacidades": [
+        "Comparar modelos abiertos en Hugging Face y ModelScope",
+        "Verificar requisitos de memoria, velocidad e idioma",
+        "Definir un modelo principal y un modelo de respaldo"
+      ],
+      "estado": "activo"
+    },
+    {
+      "id": "plugin-04",
+      "numero": "04",
+      "nombre": "Biblioteca Visual de Pantallas",
+      "skill_conectada": ".agent/skills/04-diseno-ui/SKILL.md",
+      "unidad_constructora": "Unidad 04 — Diseño UI",
+      "especialista": "Diseñador Visual de Interfaces",
+      "agente": "agente-04-diseno-ui",
+      "plataformas_conectadas": ["GitHub", "Gitee"],
+      "explicacion_sencilla": "Aporta colecciones abiertas de botones, colores, tipografías e iconos para que todas las pantallas luzcan claras y profesionales.",
+      "capacidades": [
+        "Seleccionar sistemas de componentes visuales probados",
+        "Comprobar contraste legible y orden visual en móvil y escritorio",
+        "Definir estados visuales de carga, vacío y confirmación"
+      ],
+      "estado": "activo"
+    },
+    {
+      "id": "plugin-05",
+      "numero": "05",
+      "nombre": "Asistente de Flujos Humanos",
+      "skill_conectada": ".agent/skills/05-experiencia-ux/SKILL.md",
+      "unidad_constructora": "Unidad 05 — Experiencia UX",
+      "especialista": "Especialista en Experiencia de Uso",
+      "agente": "agente-05-experiencia-ux",
+      "plataformas_conectadas": ["GitHub", "Gitee"],
+      "explicacion_sencilla": "Ayuda a simplificar cada paso dentro de la app para que cualquier persona entienda qué hacer sin perderse.",
+      "capacidades": [
+        "Detectar pasos sobrantes o formularios confusos",
+        "Revisar accesibilidad básica y navegación clara",
+        "Redactar mensajes de ayuda y confirmaciones amigables"
+      ],
+      "estado": "activo"
+    },
+    {
+      "id": "plugin-06",
+      "numero": "06",
+      "nombre": "Constructor de Aplicaciones Web",
+      "skill_conectada": ".agent/skills/06-desarrollo-web/SKILL.md",
+      "unidad_constructora": "Unidad 06 — Desarrollo Web",
+      "especialista": "Desarrollador Web",
+      "agente": "agente-06-desarrollo-web",
+      "plataformas_conectadas": ["GitHub", "Gitee"],
+      "explicacion_sencilla": "Conecta plantillas y herramientas web abiertas para construir páginas rápidas que abren en cualquier navegador.",
+      "capacidades": [
+        "Seleccionar marcos web estables y fáciles de mantener",
+        "Implementar diseño adaptable a cualquier pantalla",
+        "Validar navegación y formularios en el navegador"
+      ],
+      "estado": "activo"
+    },
+    {
+      "id": "plugin-07",
+      "numero": "07",
+      "nombre": "Constructor de Aplicaciones Móviles",
+      "skill_conectada": ".agent/skills/07-desarrollo-movil/SKILL.md",
+      "unidad_constructora": "Unidad 07 — Desarrollo Móvil",
+      "especialista": "Desarrollador Móvil",
+      "agente": "agente-07-desarrollo-movil",
+      "plataformas_conectadas": ["GitHub", "Gitee"],
+      "explicacion_sencilla": "Integra herramientas abiertas para crear apps cómodas para teléfonos y tabletas con buen manejo de batería y gestos.",
+      "capacidades": [
+        "Evaluar enfoque web instalable o app móvil nativa multiplataforma",
+        "Gestionar permisos de cámara, ubicación y notificaciones",
+        "Optimizar fluidez en teléfonos de gama básica"
+      ],
+      "estado": "activo"
+    },
+    {
+      "id": "plugin-08",
+      "numero": "08",
+      "nombre": "Motor de Servidor y Reglas",
+      "skill_conectada": ".agent/skills/08-servidor-backend/SKILL.md",
+      "unidad_constructora": "Unidad 08 — Servidor Backend",
+      "especialista": "Ingeniero de Servidor",
+      "agente": "agente-08-servidor-backend",
+      "plataformas_conectadas": ["GitHub", "Gitee"],
+      "explicacion_sencilla": "Provee piezas probadas para construir la cocina interna de la aplicación donde se validan reglas y se protegen datos.",
+      "capacidades": [
+        "Estructurar operaciones de servidor limpias y verificables",
+        "Validar entradas y manejar errores sin caídas",
+        "Aislar claves secretas fuera del alcance público"
+      ],
+      "estado": "activo"
+    },
+    {
+      "id": "plugin-09",
+      "numero": "09",
+      "nombre": "Gestor de Base de Datos",
+      "skill_conectada": ".agent/skills/09-base-de-datos/SKILL.md",
+      "unidad_constructora": "Unidad 09 — Base de Datos",
+      "especialista": "Arquitecto de Datos",
+      "agente": "agente-09-base-de-datos",
+      "plataformas_conectadas": ["GitHub", "Gitee"],
+      "explicacion_sencilla": "Conecta sistemas ordenados de almacenamiento para guardar clientes, pedidos y registros con rapidez y respaldos.",
+      "capacidades": [
+        "Modelar tablas y relaciones claras sin duplicados",
+        "Optimizar búsquedas frecuentes",
+        "Definir copias de seguridad y cambios seguros"
+      ],
+      "estado": "activo"
+    },
+    {
+      "id": "plugin-10",
+      "numero": "10",
+      "nombre": "Puente de Conexiones Externas",
+      "skill_conectada": ".agent/skills/10-integracion-apis/SKILL.md",
+      "unidad_constructora": "Unidad 10 — Integración de APIs",
+      "especialista": "Integrador de Conexiones",
+      "agente": "agente-10-integracion-apis",
+      "plataformas_conectadas": ["GitHub", "Hugging Face", "Gitee"],
+      "explicacion_sencilla": "Conecta tu aplicación con servicios externos como correos, mensajería, mapas o calendarios de forma controlada.",
+      "capacidades": [
+        "Integrar conectores oficiales con límites de espera",
+        "Manejar caídas temporales de servicios externos",
+        "Documentar claves y permisos mínimos requeridos"
+      ],
+      "estado": "activo"
+    },
+    {
+      "id": "plugin-11",
+      "numero": "11",
+      "nombre": "Escudo de Seguridad",
+      "skill_conectada": ".agent/skills/11-seguridad/SKILL.md",
+      "unidad_constructora": "Unidad 11 — Seguridad",
+      "especialista": "Especialista en Seguridad",
+      "agente": "agente-11-seguridad",
+      "plataformas_conectadas": ["GitHub", "Gitee"],
+      "explicacion_sencilla": "Revisa vulnerabilidades, permisos y cerraduras digitales para evitar accesos indebidos o robos de información.",
+      "capacidades": [
+        "Auditar validación de datos y control de permisos",
+        "Verificar cifrado de contraseñas y sesiones",
+        "Añadir límites contra abusos y saturación"
+      ],
+      "estado": "activo"
+    },
+    {
+      "id": "plugin-12",
+      "numero": "12",
+      "nombre": "Pasarela de Pagos y Cobros",
+      "skill_conectada": ".agent/skills/12-pagos-monetizacion/SKILL.md",
+      "unidad_constructora": "Unidad 12 — Pagos y Monetización",
+      "especialista": "Especialista en Pagos y Cobros",
+      "agente": "agente-12-pagos-monetizacion",
+      "plataformas_conectadas": ["GitHub", "Gitee"],
+      "explicacion_sencilla": "Integra cobros seguros, suscripciones y recibos sin guardar datos bancarios peligrosos en tu propio sistema.",
+      "capacidades": [
+        "Conectar pasarelas reconocidas con confirmación en servidor",
+        "Prevenir cobros duplicados por doble clic",
+        "Configurar entorno de pruebas antes de cobrar dinero real"
+      ],
+      "estado": "activo"
+    },
+    {
+      "id": "plugin-13",
+      "numero": "13",
+      "nombre": "Gestor de Registro y Cuentas",
+      "skill_conectada": ".agent/skills/13-registro-usuarios/SKILL.md",
+      "unidad_constructora": "Unidad 13 — Registro de Usuarios",
+      "especialista": "Gestor de Cuentas y Acceso",
+      "agente": "agente-13-registro-usuarios",
+      "plataformas_conectadas": ["GitHub", "Gitee"],
+      "explicacion_sencilla": "Facilita que cada usuario cree su cuenta, inicie sesión, recupere su clave y vea solo lo que le corresponde.",
+      "capacidades": [
+        "Implementar registro y acceso sencillo",
+        "Incluir recuperación segura de contraseña",
+        "Separar roles de cliente, operador y administrador"
+      ],
+      "estado": "activo"
+    },
+    {
+      "id": "plugin-14",
+      "numero": "14",
+      "nombre": "Acelerador de Velocidad",
+      "skill_conectada": ".agent/skills/14-velocidad-rendimiento/SKILL.md",
+      "unidad_constructora": "Unidad 14 — Velocidad y Rendimiento",
+      "especialista": "Ingeniero de Velocidad",
+      "agente": "agente-14-velocidad-rendimiento",
+      "plataformas_conectadas": ["GitHub", "Gitee", "ModelScope"],
+      "explicacion_sencilla": "Reduce tiempos de espera, comprime recursos pesados y agiliza la respuesta general de la aplicación.",
+      "capacidades": [
+        "Dividir carga inicial para apertura rápida",
+        "Configurar caché y paginación eficiente",
+        "Medir fluidez y eliminar bloqueos visuales"
+      ],
+      "estado": "activo"
+    },
+    {
+      "id": "plugin-15",
+      "numero": "15",
+      "nombre": "Módulo de Modo Sin Internet",
+      "skill_conectada": ".agent/skills/15-modo-sin-internet/SKILL.md",
+      "unidad_constructora": "Unidad 15 — Modo Sin Internet",
+      "especialista": "Especialista en Modo Offline",
+      "agente": "agente-15-modo-sin-internet",
+      "plataformas_conectadas": ["GitHub", "Gitee"],
+      "explicacion_sencilla": "Permite consultar datos y guardar cambios en el dispositivo cuando falla la señal, enviándolos al volver internet.",
+      "capacidades": [
+        "Guardar copias locales seguras para uso sin red",
+        "Encolar acciones pendientes sin duplicarlas",
+        "Mostrar estado claro de conexión al usuario"
+      ],
+      "estado": "activo"
+    },
+    {
+      "id": "plugin-16",
+      "numero": "16",
+      "nombre": "Estudio de Audio y Voz",
+      "skill_conectada": ".agent/skills/16-audio-voz/SKILL.md",
+      "unidad_constructora": "Unidad 16 — Audio y Voz",
+      "especialista": "Ingeniero de Audio y Voz",
+      "agente": "agente-16-audio-voz",
+      "plataformas_conectadas": ["Hugging Face", "ModelScope", "GitHub"],
+      "explicacion_sencilla": "Conecta herramientas abiertas para grabar voz, pasar audio a texto y leer respuestas en voz alta.",
+      "capacidades": [
+        "Integrar transcripción de voz en varios idiomas",
+        "Conectar síntesis de voz natural con modelos abiertos",
+        "Controlar duración, peso y borrado de grabaciones"
+      ],
+      "estado": "activo"
+    },
+    {
+      "id": "plugin-17",
+      "numero": "17",
+      "nombre": "Taller de Imagen y Video",
+      "skill_conectada": ".agent/skills/17-imagen-video/SKILL.md",
+      "unidad_constructora": "Unidad 17 — Imagen y Video",
+      "especialista": "Ingeniero de Imagen y Video",
+      "agente": "agente-17-imagen-video",
+      "plataformas_conectadas": ["Hugging Face", "ModelScope", "GitHub"],
+      "explicacion_sencilla": "Gestiona fotos, miniaturas, lectura visual de documentos y creación audiovisual con modelos abiertos optimizados.",
+      "capacidades": [
+        "Validar y comprimir fotos y clips al subirlos",
+        "Conectar modelos abiertos de análisis y generación visual",
+        "Aplicar límites seguros de tamaño y almacenamiento"
+      ],
+      "estado": "activo"
+    },
+    {
+      "id": "plugin-18",
+      "numero": "18",
+      "nombre": "Traductor de Idiomas y Regiones",
+      "skill_conectada": ".agent/skills/18-idiomas-traduccion/SKILL.md",
+      "unidad_constructora": "Unidad 18 — Idiomas y Traducción",
+      "especialista": "Especialista en Idiomas",
+      "agente": "agente-18-idiomas-traduccion",
+      "plataformas_conectadas": ["Hugging Face", "ModelScope", "GitHub"],
+      "explicacion_sencilla": "Prepara todos los textos, errores, monedas y fechas para que la aplicación funcione bien en cualquier idioma y país.",
+      "capacidades": [
+        "Organizar diccionarios multiidioma completos",
+        "Formatear monedas, fechas y zonas horarias locales",
+        "Apoyar traducción automática revisada"
+      ],
+      "estado": "activo"
+    },
+    {
+      "id": "plugin-19",
+      "numero": "19",
+      "nombre": "Asistente de Tiendas de Apps",
+      "skill_conectada": ".agent/skills/19-tiendas-de-apps/SKILL.md",
+      "unidad_constructora": "Unidad 19 — Tiendas de Apps",
+      "especialista": "Gestor de Tiendas de Apps",
+      "agente": "agente-19-tiendas-de-apps",
+      "plataformas_conectadas": ["GitHub", "Gitee"],
+      "explicacion_sencilla": "Prepara requisitos, fichas, capturas y políticas para publicar aplicaciones móviles en tiendas oficiales sin rechazos.",
+      "capacidades": [
+        "Verificar requisitos técnicos y legales de tiendas",
+        "Preparar textos comerciales y cuenta de prueba",
+        "Incluir opción visible de eliminación de cuenta"
+      ],
+      "estado": "activo"
+    },
+    {
+      "id": "plugin-20",
+      "numero": "20",
+      "nombre": "Lanzador en la Nube",
+      "skill_conectada": ".agent/skills/20-despliegue-nube/SKILL.md",
+      "unidad_constructora": "Unidad 20 — Despliegue en Nube",
+      "especialista": "Ingeniero de Despliegue en Nube",
+      "agente": "agente-20-despliegue-nube",
+      "plataformas_conectadas": ["GitHub", "Gitee", "ModelScope"],
+      "explicacion_sencilla": "Sube la aplicación a internet con conexión segura y deja preparado un botón rápido para actualizar o volver atrás.",
+      "capacidades": [
+        "Seleccionar alojamiento estable acorde al presupuesto",
+        "Configurar entorno de pruebas y entorno público con HTTPS",
+        "Preparar despliegue progresivo con recuperación rápida"
+      ],
+      "estado": "activo"
+    },
+    {
+      "id": "plugin-21",
+      "numero": "21",
+      "nombre": "Puente de Tecnología Asiática",
+      "skill_conectada": ".agent/skills/21-tecnologia-asiatica/SKILL.md",
+      "unidad_constructora": "Unidad 21 — Tecnología Asiática",
+      "especialista": "Especialista en Tecnología Asiática",
+      "agente": "agente-21-tecnologia-asiatica",
+      "plataformas_conectadas": ["Gitee", "ModelScope", "Hugging Face"],
+      "explicacion_sencilla": "Conecta herramientas y modelos abiertos creados en Asia desde Gitee y ModelScope, adaptándolos al idioma del proyecto.",
+      "capacidades": [
+        "Explorar soluciones rápidas y económicas en Gitee y ModelScope",
+        "Traducir documentación y validar licencias abiertas",
+        "Asegurar rutas estables de descarga internacional"
+      ],
+      "estado": "activo"
+    },
+    {
+      "id": "plugin-22",
+      "numero": "22",
+      "nombre": "Afinador de Instrucciones IA",
+      "skill_conectada": ".agent/skills/22-prompts-ia/SKILL.md",
+      "unidad_constructora": "Unidad 22 — Prompts IA",
+      "especialista": "Diseñador de Instrucciones IA",
+      "agente": "agente-22-prompts-ia",
+      "plataformas_conectadas": ["Hugging Face", "ModelScope", "GitHub"],
+      "explicacion_sencilla": "Escribe y prueba las instrucciones internas de los asistentes IA para que respondan con exactitud y sin inventar datos.",
+      "capacidades": [
+        "Definir reglas claras de tono, límites y formato",
+        "Proteger instrucciones ante mensajes manipuladores",
+        "Reducir tamaño de instrucciones para ahorrar saldo"
+      ],
+      "estado": "activo"
+    },
+    {
+      "id": "plugin-23",
+      "numero": "23",
+      "nombre": "Controlador de Ahorro y Costos",
+      "skill_conectada": ".agent/skills/23-ahorro-costos/SKILL.md",
+      "unidad_constructora": "Unidad 23 — Ahorro de Costos",
+      "especialista": "Analista de Ahorro y Costos",
+      "agente": "agente-23-ahorro-costos",
+      "plataformas_conectadas": ["GitHub", "Hugging Face", "Gitee", "ModelScope"],
+      "explicacion_sencilla": "Calcula costos mensuales reales, busca alternativas gratuitas o baratas y coloca topes para evitar gastos inesperados.",
+      "capacidades": [
+        "Estimar costo mensual por volumen de usuarios",
+        "Priorizar capas gratuitas y modelos compactos",
+        "Implementar topes diarios y alertas de consumo"
+      ],
+      "estado": "activo"
+    },
+    {
+      "id": "plugin-24",
+      "numero": "24",
+      "nombre": "Guardián de Privacidad de Datos",
+      "skill_conectada": ".agent/skills/24-privacidad-datos/SKILL.md",
+      "unidad_constructora": "Unidad 24 — Privacidad de Datos",
+      "especialista": "Oficial de Privacidad de Datos",
+      "agente": "agente-24-privacidad-datos",
+      "plataformas_conectadas": ["GitHub", "Gitee"],
+      "explicacion_sencilla": "Vigila que la app pida solo los datos indispensables, avise con transparencia y permita borrar cuentas fácilmente.",
+      "capacidades": [
+        "Auditar recolección mínima de datos personales",
+        "Diseñar avisos de privacidad y consentimiento claros",
+        "Garantizar borrado completo y caducidad de archivos temporales"
+      ],
+      "estado": "activo"
+    },
+    {
+      "id": "plugin-25",
+      "numero": "25",
+      "nombre": "Redactor de Manuales Sencillos",
+      "skill_conectada": ".agent/skills/25-documentacion/SKILL.md",
+      "unidad_constructora": "Unidad 25 — Documentación",
+      "especialista": "Redactor Técnico y Guías",
+      "agente": "agente-25-documentacion",
+      "plataformas_conectadas": ["GitHub", "Gitee"],
+      "explicacion_sencilla": "Traduce todo el funcionamiento del proyecto a manuales paso a paso fáciles de seguir sin saber programar.",
+      "capacidades": [
+        "Redactar guías claras de encendido, uso y mantenimiento",
+        "Crear preguntas frecuentes y primeros auxilios",
+        "Verificar que el manual coincida con la app entregada"
+      ],
+      "estado": "activo"
+    }
+  ]
+}
